@@ -21,3 +21,21 @@ Use JSP comments to keep page source clear of the comments.
 ## Put CSS at the end of the <head> tag
 
 Putting CSS styles and external stylesheets in `<head>` makes the page load faster.
+
+## Put JS at the end of <body> tag
+
+Putting the external scripts in the end ensures that page rendering is not blocked due to loading of a script.
+
+## Make more use of semantic elements
+
+Markup should be framed with semantic elements.
+
+## Properly use element and attributes names
+
+Always use lower case for element name and attributes.
+Always use double quotes for attributes.
+
+## Always Close Tags
+
+Modern browsers closes any stray open tag. This is good if you forget end a tag there, but it will cause issues if that tag is prematurely closed moving the elements after that out of the wrapper. So, it is better to always close the tags.
+Also, close the tags in the correct order.
