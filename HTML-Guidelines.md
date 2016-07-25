@@ -19,16 +19,18 @@ Additionally, every page should have `<html>, <head>, <body> & <title>` tags.
 </html>
 ```
 
-`<!DOCTYPE html>`
-`<html>`
-	`<head>`
-		`<title>Proper use of Doctype and HTML elements</title>`
-	`</head>`
-	`<body>`
-		`<p>Doctype should be the first tag in any webpage.</p>`
-		`<p>Always give a nice title for your page.</p>`
-	`</body>`
-`</html>`
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Proper use of Doctype and HTML elements</title>
+	</head>
+	<body>
+		<p>Doctype should be the first tag in any webpage.</p>
+		<p>Always give a nice title for your page.</p>
+	</body>
+</html>
+```
 
 ### Keep your code clean & clear
 
