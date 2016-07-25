@@ -77,6 +77,20 @@ Always use lower case for element name and attributes.
 
 Always use double quotes for attributes.
 
+```html
+<!-- Bad -->
+<DIV>
+	<P CLASS="label">Element & attributes names must be in lowercase.</P>
+	<A href = '/link' class=btn>Use double quotes only as the standard</A>
+</DIV>
+
+<!-- Good -->
+<div>
+	<p class="label">Element & attributes names must be in lowercase.</p>
+	<a href="/link" class="btn">Use double quotes only as the standard</a>
+</div>
+```
+
 ### Always Close Tags
 
 Modern browsers closes any stray open tag. This is good if you forget end a tag there, but it will cause issues if that tag is prematurely closed moving the elements after that out of the wrapper. So, it is better to always close the tags.
