@@ -1,4 +1,4 @@
-# Welcome to the Something-New wiki!
+# Best Practices and Project Guidelines
 
-Testing the wiki
+All code in any code-base should look like a single person typed it, no matter how many people contributed. - [idiomatic.js](https://github.com/rwaldron/idiomatic.js)
 
