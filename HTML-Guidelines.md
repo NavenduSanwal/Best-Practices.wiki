@@ -1,4 +1,4 @@
-## Use proper Doctype
+### Use proper Doctype
 
 Doctype is a must for every webpage. And it should be first thing in the page source above <html> and NOTHING should be above it, be any HTML markup, CSS rules, JS code or any comments. Otherwise, the browser will render the page in quirks mode and may cause some unexpected issues.
 
@@ -66,7 +66,7 @@ Never put a block element inside inline element
 
 Only `li` should be the immediate child of `ul`
 
-## Keep nesting depth to a minimum
+### Keep nesting depth to a minimum
 
 Don't overuse tags while nesting. A common example includes that of multiple nested divs, use of `span` inside `p` for a label, etc.
 
