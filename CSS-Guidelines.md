@@ -58,6 +58,16 @@ To override !important, we will need another !important with greater specificity
 
 Adding vendor prefixes will support for a wide range of browsers and devices.
 
+```css
+.animate {
+	-webkit-transition: all 2s linear;
+	-moz-transition: all 2s linear;
+	-ms-transition: all 2s linear;
+	-o-transition: all 2s linear;
+	transition: all 2s linear;
+}
+```
+
 ### Reuse styles and remove duplicate rules
 
 Identify the generic styles which can be used in future also and make it a global style.
