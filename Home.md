@@ -10,9 +10,9 @@ All code in any code-base should look like a single person typed it, no matter h
 * Refactor
 
 ## Table of Contents
-1. HTML
-1. CSS
-1. Javascript
+1. [HTML Guidelines](https://github.com/NavenduSanwal/Something-New/wiki/HTML-Guidelines)
+1. [CSS Guidelines](https://github.com/NavenduSanwal/Something-New/wiki/CSS-Guidelines)
+1. [Javascript Guidelines](https://github.com/NavenduSanwal/Something-New/wiki/JS-Guidelines)
 
 ## References
 
