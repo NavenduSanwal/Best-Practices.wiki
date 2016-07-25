@@ -6,6 +6,28 @@ For HTML5, which is the current standard for web pages, use `<!DOCTYPE html>`
 
 Additionally, every page should have `<html>, <head>, <body> & <title>` tags.
 
+`<!-- This comment is appearing before doctype -->`
+`<!DOCTYPE html>`
+`<html>`
+	`<head>`
+		`<!-- Title is missing here -->`
+	`</head>`
+	`<body>`
+		`<p>The <head> tag doesn't contain <title> element.</p>`
+	`</body>`
+`</html>`
+
+`<!DOCTYPE html>`
+`<html>`
+	`<head>`
+		`<title>Proper use of Doctype and HTML elements</title>`
+	`</head>`
+	`<body>`
+		`<p>Doctype should be the first tag in any webpage.</p>`
+		`<p>Always give a nice title for your page.</p>`
+	`</body>`
+`</html>`
+
 ### Keep your code clean & clear
 
 Strictly maintain proper indentation for nested elements. One indentation = 1 tab/4spaces, no more, no less.
