@@ -23,16 +23,17 @@ A CSS selector with higher specificity overrides the one with lower specificity.
 1. Elements, pesudo-elements selectors have a specificity of 1
 1. Universal selector(*) has a specificity of 0
 
-> Rule	Specificity
-> p	001
-> div p	002
-> .name p	011
-> #content	100
-> body #content .name p.title a:hover	133
-> body [id=content] .name p:first-line	023
-> body #content p:not(.title)	112
+` Rule	                               Specificity`
+` p	                                  001`
+` div p	                                  002`
+` .name p	                          011`
+` #content	                          100`
+` body #content .name p.title a:hover	  133`
+` body [id=content] .name p:first-line	  023`
+` body #content p:not(.title)	          112`
 
 Note:
+
 :not() is a pseudo-class but it doesn't add any specificity on its own, but what is inside its parentheses does.
 
 Inline styles override any order of specificity. Think of its value as 1000.
