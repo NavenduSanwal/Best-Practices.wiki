@@ -44,17 +44,34 @@ Use of proper comments allows for better maintainability.
 
 Use JSP comments to keep page source clear of the comments.
 
-### Put CSS at the end of the <head> tag
+### Put CSS at the end of the `<head>` tag
 
 Putting CSS styles and external stylesheets in `<head>` makes the page load faster.
 
-### Put JS at the end of <body> tag
+### Put JS at the end of `<body>` tag
 
 Putting the external scripts in the end ensures that page rendering is not blocked due to loading of a script.
 
 ### Make more use of semantic elements
 
 Markup should be framed with semantic elements.
+
+```html
+<ul>
+	<li><a href="#">List item 1</a></li>
+	<li><a href="#">List item 2</a></li>
+	<li><a href="#">List item 3</a></li>
+</ul>
+
+
+<p>This is some text.</p>
+
+
+<figure class="imageWrapper">
+	<figcaption>Title for the image</figcaption>
+	<img alt="random image" src="random.png">
+</figure>
+```
 
 ### Properly use element and attributes names
 
