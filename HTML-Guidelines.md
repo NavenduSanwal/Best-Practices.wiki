@@ -6,7 +6,7 @@ For HTML5, which is the current standard for web pages, use `<!DOCTYPE html>`
 
 Additionally, every page should have `<html>, <head>, <body> & <title>` tags.
 
-`<!-- This comment is appearing before doctype -->
+```<!-- This comment is appearing before doctype -->
 <!DOCTYPE html>
 <html>
 	<head>
@@ -15,7 +15,7 @@ Additionally, every page should have `<html>, <head>, <body> & <title>` tags.
 	<body>
 		<p>The <head> tag doesn't contain <title> element.</p>
 	</body>`
-</html>`
+</html>```
 
 `<!DOCTYPE html>`
 `<html>`
