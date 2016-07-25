@@ -56,16 +56,14 @@ Putting the external scripts in the end ensures that page rendering is not block
 
 Markup should be framed with semantic elements.
 
-```html
+```html 
 <ul>
 	<li><a href="#">List item 1</a></li>
 	<li><a href="#">List item 2</a></li>
 	<li><a href="#">List item 3</a></li>
 </ul>
 
-
 <p>This is some text.</p>
-
 
 <figure class="imageWrapper">
 	<figcaption>Title for the image</figcaption>
