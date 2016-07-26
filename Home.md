@@ -17,6 +17,6 @@ All code in any code-base should look like a single person typed it, no matter h
 ## References
 
 1. [HTML(5) Style Guide](http://www.w3schools.com/html/html5_syntax.asp)
-1. [Specifics on CSS Specificity | CSS-Tricks]("https://css-tricks.com/specifics-on-css-specificity/)
+1. [Specifics on CSS Specificity | CSS-Tricks](https://css-tricks.com/specifics-on-css-specificity/)
 1. [idiomatic.js](https://github.com/rwaldron/idiomatic.js/)
 1. [JSHint](http://jshint.com/contribute/)
